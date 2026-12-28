@@ -27,8 +27,8 @@ pub fn parse_args(args: Vec<String>) -> (String, usize) {
                         }
                     }
                 }
-                Err(e) => {
-                    eprintln!("Error: {}", e);
+                Err(_) => {
+                    eprintln!("Error: head must be a non-negative integer",);
                     exit(1);
                 }
             }
